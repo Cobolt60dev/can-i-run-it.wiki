@@ -1,0 +1,1 @@
+Can I Run It? · by Paul Bardell - Cobolt60 Studios · [Apache License 2.0](https://github.com/Cobolt60dev/can-i-run-it/blob/main/LICENSE) · [Report an issue](https://github.com/Cobolt60dev/can-i-run-it/issues)
